@@ -138,7 +138,7 @@ alias umu-on-wine='WINEPREFIX=~/.wine PROTONPATH=$PROTON umu-run'
 
 # SERVER {{{
 alias backup='sudo rsync --progress --recursive --perms --update'
-alias underleaf-backup='backup /home/nicomr/redis_data/ /mnt/disk1/redis_data/ && backup /home/nicomr/sharelatex_data/ /mnt/disk1/sharelatex_data/ && backup /home/nicomr/mongo_data/ /mnt/disk1/mongo_data/'
+alias underleaf-backup='backup /home/nicomr/underleaf-data/ /mnt/disk1/underleaf-data/'
 alias tunnel='screen -r playit.gg'
 alias awake-server='wakeonlan $(cat ~/.serverMAC)'
 alias aa2='z aa2 && activate'
